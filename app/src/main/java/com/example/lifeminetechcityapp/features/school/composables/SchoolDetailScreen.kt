@@ -67,7 +67,8 @@ fun SchoolDetailScreen(
                     title = {
                         ComposeViewUtils.TextView(
                             text = stringResource(R.string.school_detail),
-                            fontSize = 18.sp
+                            fontSize = 18.sp,
+                            modifier = Modifier.padding(horizontal = 12.dp)
                         )
                     },
                     navigationIcon = {
@@ -78,7 +79,7 @@ fun SchoolDetailScreen(
                             Icon(
                                 imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                                 contentDescription = "Back",
-                                modifier = Modifier.size(24.dp)
+                                modifier = Modifier.size(28.dp)
                             )
                         }
                     },
