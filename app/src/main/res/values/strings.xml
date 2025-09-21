@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">LifemineTechCityApp</string>
+    <string name="generic_error">"Something went wrong"</string>
+    <string name="retry">Retry</string>
+    <string name="no_detail_available">No Details Available</string>
+    <string name="school_detail">School Details</string>
+    <string name="overview_heading">Overview</string>
+    <string name="no_overview_available">No overview available</string>
+    <string name="transport_heading">Transport</string>
+    <string name="accessibility_heading"><![CDATA[Accessibility & Safety]]></string>
+    <string name="contacts_heading">Contact</string>
+    <string name="sat_score_heading">SAT Scores</string>
+    <string name="offer_rate_heading">Offer Rate</string>
+    <string name="priorities_heading">Admissions Priorities</string>
+    <string name="requirements_heading">Requirements</string>
+    <string name="sports_heading">Sports</string>
+    <string name="extra_curricular_heading">Extracurricular Activities</string>
+    <string name="academics_opportunity_heading"><![CDATA[Academics & Opportunities]]></string>
+    <string name="students">Students: %1$s</string>
+    <string name="grades">"Grades: "</string>
+    <string name="accessibility_description">Accessibility: %1$s</string>
+    <string name="attendance">Attendance Rate: %1$d%%</string>
+    <string name="feel_safe">Students feel safe: %1$d%%</string>
+    <string name="math">Math</string>
+    <string name="reading">Reading</string>
+    <string name="writing">Writing</string>
+    <string name="new_york_city_school">New York City Schools</string>
+</resources>
